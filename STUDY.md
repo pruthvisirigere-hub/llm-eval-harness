@@ -103,27 +103,108 @@ Bad eval set:
 Good eval set:
 
 - Enough questions per category to make a percentage meaningful (at least 4–5
-  per category; ours has 4 per category across 5 categories).
+  per category; ours has 20 per category across 5 categories).
 - Questions written from the knowledge base, not from the system's answers.
 - A mix of easy lookups ("how much is X?") and questions that need the
   retriever to pick the right chunk.
 - Edge cases: a question whose answer is not in the KB at all (the system
   should say it does not know, not invent an answer).
 
-If you extend this project, the single highest-value change is growing the
-eval set from 20 to 50+ questions and adding a few unanswerable ones.
+If you extend this project, the single highest-value change used to be
+growing the eval set from 20 to 50+ questions and adding a few unanswerable
+ones. That upgrade is now done — see "The upgrade" below. The next one is
+running the judge for real and verifying it by hand.
+
+## The upgrade: 100 questions, structured outputs, LLM-as-judge
+
+### The picture first
+
+Before this upgrade, the harness tested the model on 20 questions and scored
+it by keyword matching — did the answer contain the right words? That gave
+95% keyword-match accuracy, which sounded good. But 20 questions is too
+small to trust: one wrong answer moves the score by 5%. And keyword matching
+cannot tell a right answer worded differently from a wrong answer that
+happens to contain the right word.
+
+After the upgrade, the harness tests 100 questions, asks the model to answer
+in a fixed JSON shape, and grades every answer twice: once by keyword match
+(the old baseline, kept for comparison) and once by a second LLM — the
+judge — that reads the answer against the stored ground truth and says
+correct, partially correct, or incorrect, with a reason. The bigger set
+scores *lower* — 89% keyword-match instead of 95% — and that is the point:
+the new questions (comparisons, multi-fact lookups, simple arithmetic like
+"two bags at $18 each") exposed 11 real retrieval failures the small set
+hid. A lower, honest number beats a higher, meaningless one.
+
+### Phase 1 — Bigger dataset (20 → 100 questions)
+
+- **What changed:** `data/eval_set_v2.jsonl` — 100 questions, 5 categories
+  × 20, pricing well covered because it was the weakest category. Every
+  question now stores a **ground-truth answer** next to its keywords, and
+  the original 20 lead the file unchanged so old and new scores stay
+  comparable. One wrong answer now moves the score by 1%, not 5%.
+- **What it teaches:** an accuracy number is only as credible as the eval
+  set behind it. A good set is big enough per category for a percentage to
+  mean something, covers every category, and includes hard questions — not
+  just the ones you know you pass.
+
+### Phase 2 — Structured outputs
+
+- **What changed:** the model must answer in a fixed JSON shape,
+  `{"answer": "...", "source": "<KB section title>"}`, instead of free
+  text. `parse_structured_output()` accepts plain JSON and JSON in a code
+  fence; anything else is counted as a format failure. Format compliance
+  is scored **separately** from correctness — the local model scores 100%
+  because it builds the JSON itself, which proves the format is trivially
+  satisfiable here and the real test is correctness, not format.
+- **What it teaches:** in production, models rarely answer in free text —
+  they fill a format, and "followed the format" is a different question
+  from "got it right". Scoring them separately stops one failure hiding
+  behind the other.
+
+### Phase 3 — LLM-as-judge
+
+- **What changed:** `judge_answer()` sends each question, its ground
+  truth, and the model's answer to a second LLM (same OpenRouter path as
+  the `openrouter` model, `--judge` flag, needs `OPENROUTER_API_KEY`) and
+  gets back a verdict — correct (1.0), partially correct (0.5), or
+  incorrect (0.0) — with a reason. Keyword match keeps running as the
+  baseline and both numbers are reported side by side, per category and
+  overall. A judge verdict the code does not recognise counts as
+  incorrect, never as a pass, and one failed grading call never kills the
+  run. The judge itself is not blindly trusted: the next step is to
+  hand-check at least 10 graded answers and record how often you agree
+  with it.
+- **What it teaches:** keyword matching fails in exactly two directions —
+  a right answer in different words scores low, and a wrong answer
+  containing the right keywords scores high. The judge fixes both, but it
+  introduces a new problem: who grades the grader? That is why the
+  hand-check matters, and why the keyword baseline stays — two independent
+  scorers disagreeing is itself a signal.
+- **Status (honest):** the judge code is built and tested with an injected
+  fake judge, but it has not run for real yet — there is no OpenRouter API
+  key in this environment. No judge numbers are claimed anywhere until a
+  real `--judge` run happens.
+
+### The one sentence to say in an interview
+
+"I upgraded my eval harness from 20 keyword-matched questions to a
+100-question set with structured outputs and an LLM judge, and I can explain
+exactly where keyword matching fails."
 
 ## How the pieces map to the code
 
 | Idea | Where it lives |
 |---|---|
-| Eval set (questions + expected facts) | `data/eval_set.jsonl` |
+| Eval set (questions + expected facts) | `data/eval_set.jsonl` (20) and `data/eval_set_v2.jsonl` (100, with ground truths) |
 | Knowledge base the model answers from | `data/kb.md` |
 | The "model": TF-IDF retrieval, extractive answers | `answer_local()` in `run_eval.py` |
 | The "model": OpenRouter API comparison | `answer_openrouter()` in `run_eval.py` |
+| Structured outputs (JSON answer + source) | `parse_structured_output()`, `answer_local_structured()`, `answer_openrouter_structured()` |
+| LLM-as-judge grading | `judge_answer()`, `call_openrouter_judge()` |
 | Scoring (keyword match) | `score_answer()` |
 | Token + cost estimates | `estimate_tokens()`, `estimate_cost()` |
-| Per-category aggregation, worst category | `aggregate_results()` |
+| Per-category aggregation, worst category | `aggregate_results()` — keyword and judge metrics kept separate |
 | The readable report | `render_report_md()` → `results/report.md` |
 | The trace log (observability) | `results/traces.jsonl` |
 | Prices, thresholds | `config.yaml` |
@@ -134,10 +215,13 @@ eval set from 20 to 50+ questions and adding a few unanswerable ones.
    Hand-testing five answers is vibes. A harness gives repeatable numbers, so
    every change can be proven better or worse, and regressions get caught.
 2. **"Your accuracy is X%. Why should I trust that number?"**
-   Talk about the eval set: 20 questions, 5 categories, written from the KB
-   before running anything. Then be honest: keyword match is a proxy, it can
-   be gamed, and the set is still small — the next step is a bigger set and an
-   LLM judge.
+   Talk about the eval set: 100 questions, 5 categories × 20, written from
+   the KB before running anything, with a stored ground truth on every
+   question. Then say which number you mean — keyword-match accuracy (89%
+   on the local model) and judge accuracy are different numbers, reported
+   separately. Then be honest: keyword match can be gamed, and the judge
+   is a second model whose own grades need a hand-check. The upgrade
+   section above is the full version of this answer.
 3. **"What was the weakest category, and what did you do about it?"**
    Read it from the report's Findings section. The answer is never "nothing,
    it was fine" — there is always a weakest category, and the fix is either

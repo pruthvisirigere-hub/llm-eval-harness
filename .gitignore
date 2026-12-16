@@ -5,3 +5,9 @@ venv/
 .pytest_cache/
 results/
 .env
+results_judge/checkpoint.jsonl
+results_judge/report.json
+results_judge/report.md
+results_judge/traces.jsonl
+results_judge/handcheck_10.md
+results_judge/STATUS.md

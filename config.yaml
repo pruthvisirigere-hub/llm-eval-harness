@@ -24,5 +24,12 @@ openrouter:
   # characters so the request stays small and cheap.
   max_context_chars: 6000
 
+judge:
+  # Used only with: python run_eval.py --judge
+  # Same OpenRouter path and key as the openrouter model. The judge grades
+  # answers against the dataset's ground_truth fields.
+  model: "openai/gpt-4o-mini"
+  base_url: "https://openrouter.ai/api/v1/chat/completions"
+
 run:
   default_model: local

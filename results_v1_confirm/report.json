@@ -1,0 +1,70 @@
+{
+  "total_questions": 20,
+  "passed": 19,
+  "accuracy": 0.95,
+  "keyword_accuracy": 0.95,
+  "judge_accuracy": null,
+  "judged": 0,
+  "format_compliance_rate": 1.0,
+  "format_compliant": 20,
+  "mean_score": 0.925,
+  "avg_latency_seconds": 0.001815,
+  "total_latency_seconds": 0.0363,
+  "total_input_tokens": 199,
+  "total_output_tokens": 1341,
+  "total_estimated_cost": 0.83445,
+  "currency": "USD",
+  "pass_threshold": 0.5,
+  "categories": {
+    "brewing": {
+      "total": 4,
+      "passed": 4,
+      "accuracy": 1.0,
+      "mean_score": 1.0,
+      "judge_accuracy": null,
+      "judged": 0,
+      "format_compliance_rate": 1.0
+    },
+    "company": {
+      "total": 4,
+      "passed": 4,
+      "accuracy": 1.0,
+      "mean_score": 1.0,
+      "judge_accuracy": null,
+      "judged": 0,
+      "format_compliance_rate": 1.0
+    },
+    "policies": {
+      "total": 4,
+      "passed": 4,
+      "accuracy": 1.0,
+      "mean_score": 1.0,
+      "judge_accuracy": null,
+      "judged": 0,
+      "format_compliance_rate": 1.0
+    },
+    "pricing": {
+      "total": 4,
+      "passed": 3,
+      "accuracy": 0.75,
+      "mean_score": 0.75,
+      "judge_accuracy": null,
+      "judged": 0,
+      "format_compliance_rate": 1.0
+    },
+    "products": {
+      "total": 4,
+      "passed": 4,
+      "accuracy": 1.0,
+      "mean_score": 0.875,
+      "judge_accuracy": null,
+      "judged": 0,
+      "format_compliance_rate": 1.0
+    }
+  },
+  "worst_category": "pricing",
+  "worst_category_by_judge": null,
+  "model": "local",
+  "dataset": "data/eval_set.jsonl",
+  "judge_enabled": false
+}

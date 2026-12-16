@@ -1,0 +1,100 @@
+{"question": "When was Blue Peak Coffee Roasters founded?", "expected_keywords": ["2018"], "ground_truth": "Blue Peak Coffee Roasters was founded in 2018.", "category": "company"}
+{"question": "Who founded Blue Peak Coffee Roasters?", "expected_keywords": ["Maya Chen", "Jordan Okafor"], "ground_truth": "Maya Chen and Jordan Okafor founded Blue Peak Coffee Roasters.", "category": "company"}
+{"question": "Where is the flagship Blue Peak store located?", "expected_keywords": ["Portland"], "ground_truth": "The flagship store is in Portland, Oregon.", "category": "company"}
+{"question": "How many store locations does Blue Peak have?", "expected_keywords": ["three", "Portland", "Seattle", "Austin"], "ground_truth": "Blue Peak has three store locations: Portland, Seattle, and Austin.", "category": "company"}
+{"question": "What is the Summit Blend?", "expected_keywords": ["Summit Blend", "medium roast"], "ground_truth": "The Summit Blend is Blue Peak's signature medium roast, made from Ethiopian and Colombian beans.", "category": "products"}
+{"question": "Which Blue Peak coffee is a dark roast?", "expected_keywords": ["Midnight Dark", "dark roast"], "ground_truth": "Midnight Dark is Blue Peak's darkest roast.", "category": "products"}
+{"question": "Does Blue Peak sell decaf coffee?", "expected_keywords": ["Moonlight Decaf", "decaf"], "ground_truth": "Yes, Moonlight Decaf is Blue Peak's decaf coffee, made from Colombian beans using the sugarcane decaf process.", "category": "products"}
+{"question": "What cold brew product does Blue Peak sell?", "expected_keywords": ["cold brew", "$4.50"], "ground_truth": "Blue Peak sells ready-to-drink cold brew in 12oz cans for $4.50 each.", "category": "products"}
+{"question": "How much does a 12oz bag of Summit Blend cost?", "expected_keywords": ["$18"], "ground_truth": "A 12oz bag of Summit Blend costs $18.", "category": "pricing"}
+{"question": "How much is the Midnight Dark roast?", "expected_keywords": ["$20"], "ground_truth": "A 12oz bag of Midnight Dark costs $20.", "category": "pricing"}
+{"question": "What is the monthly subscription price?", "expected_keywords": ["$16"], "ground_truth": "The coffee subscription costs $16 per month for one 12oz bag.", "category": "pricing"}
+{"question": "How much do you need to spend for free shipping?", "expected_keywords": ["$35", "free shipping"], "ground_truth": "Orders over $35 ship free anywhere in the United States.", "category": "pricing"}
+{"question": "What is Blue Peak's return policy?", "expected_keywords": ["30-day", "returns"], "ground_truth": "Blue Peak offers 30-day returns on unopened bags of coffee.", "category": "policies"}
+{"question": "Can I pause my coffee subscription?", "expected_keywords": ["pause anytime"], "ground_truth": "Yes, subscribers can pause anytime from their account page.", "category": "policies"}
+{"question": "How does the Peak Points loyalty program work?", "expected_keywords": ["Peak Points", "100 points", "$10"], "ground_truth": "Peak Points gives 1 point for every $1 spent; at 100 points you get a $10 reward.", "category": "policies"}
+{"question": "Are Blue Peak's coffee bags compostable?", "expected_keywords": ["compostable"], "ground_truth": "Yes, all Blue Peak coffee bags are compostable.", "category": "policies"}
+{"question": "What coffee-to-water ratio does Blue Peak recommend for pour-over?", "expected_keywords": ["1:16"], "ground_truth": "Blue Peak recommends a 1:16 coffee-to-water ratio for pour-over.", "category": "brewing"}
+{"question": "What water temperature should I use for pour-over?", "expected_keywords": ["200°F"], "ground_truth": "Use water heated to 200°F for pour-over.", "category": "brewing"}
+{"question": "What grind size is best for pour-over?", "expected_keywords": ["medium-fine"], "ground_truth": "A medium-fine grind size is best for pour-over.", "category": "brewing"}
+{"question": "When are the Saturday coffee cuppings held?", "expected_keywords": ["Saturdays", "10am"], "ground_truth": "Public coffee cuppings are held on Saturdays at 10am at the Portland flagship store.", "category": "brewing"}
+{"question": "Where did Blue Peak start?", "expected_keywords": ["market stall"], "ground_truth": "Blue Peak started as a single market stall.", "category": "company"}
+{"question": "What is Blue Peak's mission?", "expected_keywords": ["specialty coffee", "approachable"], "ground_truth": "Blue Peak's mission is to make specialty coffee approachable without being pretentious.", "category": "company"}
+{"question": "What time does the Portland flagship store open?", "expected_keywords": ["7am"], "ground_truth": "The Portland flagship store opens at 7am.", "category": "company"}
+{"question": "What time does the Seattle store close?", "expected_keywords": ["5pm"], "ground_truth": "The Seattle store closes at 5pm.", "category": "company"}
+{"question": "What time does the Austin store open?", "expected_keywords": ["8am"], "ground_truth": "The Austin store opens at 8am.", "category": "company"}
+{"question": "Which Blue Peak store is open latest in the evening?", "expected_keywords": ["Portland", "Austin", "6pm"], "ground_truth": "The Portland and Austin stores are open until 6pm, later than Seattle at 5pm.", "category": "company"}
+{"question": "Do all three Blue Peak stores sell whole-bean coffee?", "expected_keywords": ["whole-bean"], "ground_truth": "Yes, all three locations sell whole-bean coffee.", "category": "company"}
+{"question": "Do all three stores serve espresso drinks?", "expected_keywords": ["espresso"], "ground_truth": "Yes, all three locations serve espresso drinks.", "category": "company"}
+{"question": "How often does Blue Peak roast its coffee?", "expected_keywords": ["weekly"], "ground_truth": "Blue Peak roasts all of its coffee in small weekly batches.", "category": "company"}
+{"question": "How many hours is the Portland store open each day?", "expected_keywords": ["7am", "6pm"], "ground_truth": "The Portland store is open from 7am to 6pm, which is 11 hours.", "category": "company"}
+{"question": "In which city is Blue Peak's flagship store?", "expected_keywords": ["Portland", "Oregon"], "ground_truth": "The flagship store is in Portland, Oregon.", "category": "company"}
+{"question": "How many founders does Blue Peak have?", "expected_keywords": ["Maya Chen", "Jordan Okafor"], "ground_truth": "Blue Peak has two founders, Maya Chen and Jordan Okafor.", "category": "company"}
+{"question": "Does Blue Peak roast its coffee in large batches?", "expected_keywords": ["small", "weekly"], "ground_truth": "No, Blue Peak roasts in small weekly batches.", "category": "company"}
+{"question": "Is the Seattle store open on Sundays?", "expected_keywords": ["daily"], "ground_truth": "Yes, the Seattle store is open daily from 7am to 5pm.", "category": "company"}
+{"question": "Where is Blue Peak based?", "expected_keywords": ["Portland", "Oregon"], "ground_truth": "Blue Peak is based in Portland, Oregon.", "category": "company"}
+{"question": "Which two states have Blue Peak stores besides Oregon?", "expected_keywords": ["Washington", "Texas"], "ground_truth": "Washington and Texas have Blue Peak stores besides Oregon.", "category": "company"}
+{"question": "What beans is the Summit Blend made from?", "expected_keywords": ["Ethiopia", "Colombia"], "ground_truth": "The Summit Blend is made from beans from Ethiopia and Colombia.", "category": "products"}
+{"question": "What does the Summit Blend taste like?", "expected_keywords": ["red apple", "caramel", "cocoa"], "ground_truth": "The Summit Blend tastes of red apple, caramel, and cocoa.", "category": "products"}
+{"question": "What brewing methods work well for Summit Blend?", "expected_keywords": ["pour-over", "drip"], "ground_truth": "Summit Blend works well for both pour-over and drip machines.", "category": "products"}
+{"question": "What beans is Midnight Dark made from?", "expected_keywords": ["Sumatra", "Brazil"], "ground_truth": "Midnight Dark is made from beans from Sumatra and Brazil.", "category": "products"}
+{"question": "What does Midnight Dark taste like?", "expected_keywords": ["dark chocolate", "molasses", "smoke"], "ground_truth": "Midnight Dark tastes of dark chocolate, molasses, and smoke.", "category": "products"}
+{"question": "What is the best way to brew Midnight Dark?", "expected_keywords": ["espresso", "French press"], "ground_truth": "Midnight Dark is best brewed as espresso or in a French press.", "category": "products"}
+{"question": "Where does the Sunrise Light coffee come from?", "expected_keywords": ["Yirgacheffe", "Ethiopia"], "ground_truth": "Sunrise Light is a single origin from Yirgacheffe, Ethiopia.", "category": "products"}
+{"question": "What does Sunrise Light taste like?", "expected_keywords": ["peach", "jasmine", "honey"], "ground_truth": "Sunrise Light tastes of peach, jasmine, and honey.", "category": "products"}
+{"question": "What is the best brewing method for Sunrise Light?", "expected_keywords": ["pour-over"], "ground_truth": "Sunrise Light is best brewed as pour-over.", "category": "products"}
+{"question": "How is Moonlight Decaf decaffeinated?", "expected_keywords": ["sugarcane"], "ground_truth": "Moonlight Decaf uses the sugarcane decaf process.", "category": "products"}
+{"question": "What does Moonlight Decaf taste like?", "expected_keywords": ["milk chocolate", "hazelnut"], "ground_truth": "Moonlight Decaf tastes of milk chocolate and hazelnut.", "category": "products"}
+{"question": "Is Moonlight Decaf available ground?", "expected_keywords": ["ground"], "ground_truth": "Yes, Moonlight Decaf is available as whole bean or ground.", "category": "products"}
+{"question": "What is the Summit Blend used to brew the cold brew cans?", "expected_keywords": ["Summit Blend"], "ground_truth": "The cold brew cans are brewed from the Summit Blend.", "category": "products"}
+{"question": "How long are the cold brew cans steeped?", "expected_keywords": ["18 hours"], "ground_truth": "The cold brew cans are steeped for 18 hours.", "category": "products"}
+{"question": "Where can you buy Blue Peak cold brew cans?", "expected_keywords": ["stores", "online"], "ground_truth": "Cold brew cans are sold in all three stores and online.", "category": "products"}
+{"question": "Which Blue Peak roast is the lightest?", "expected_keywords": ["Sunrise Light", "light roast"], "ground_truth": "Sunrise Light is the light roast.", "category": "products"}
+{"question": "How much does a 12oz bag of Sunrise Light cost?", "expected_keywords": ["$19"], "ground_truth": "A 12oz bag of Sunrise Light costs $19.", "category": "pricing"}
+{"question": "How much does a 12oz bag of Moonlight Decaf cost?", "expected_keywords": ["$18"], "ground_truth": "A 12oz bag of Moonlight Decaf costs $18.", "category": "pricing"}
+{"question": "Which Blue Peak roast costs the most per 12oz bag?", "expected_keywords": ["Midnight Dark", "$20"], "ground_truth": "Midnight Dark costs the most at $20 per 12oz bag.", "category": "pricing"}
+{"question": "Which Blue Peak roasts cost $18 per bag?", "expected_keywords": ["Summit Blend", "Moonlight Decaf"], "ground_truth": "Summit Blend and Moonlight Decaf both cost $18 per 12oz bag.", "category": "pricing"}
+{"question": "How much does one cold brew can cost?", "expected_keywords": ["$4.50"], "ground_truth": "One cold brew can costs $4.50.", "category": "pricing"}
+{"question": "How much does the coffee subscription cost per year?", "expected_keywords": ["$16", "$192"], "ground_truth": "The subscription costs $16 per month, which is $192 per year.", "category": "pricing"}
+{"question": "How much is a 5lb wholesale bag?", "expected_keywords": ["$55"], "ground_truth": "Wholesale pricing starts at $55 per 5lb bag.", "category": "pricing"}
+{"question": "What is the minimum wholesale order?", "expected_keywords": ["four bags"], "ground_truth": "The minimum wholesale order is four bags.", "category": "pricing"}
+{"question": "How much would four wholesale bags cost at the starting price?", "expected_keywords": ["$55", "$220"], "ground_truth": "Four bags at $55 each costs $220.", "category": "pricing"}
+{"question": "How much does a subscription bag cost compared to buying the same bag in store?", "expected_keywords": ["$16", "$18"], "ground_truth": "A subscription bag costs $16 per month, while a 12oz bag in store costs $18.", "category": "pricing"}
+{"question": "How much would two bags of Summit Blend cost?", "expected_keywords": ["$18", "$36"], "ground_truth": "Two bags of Summit Blend at $18 each cost $36.", "category": "pricing"}
+{"question": "What is the cheapest Blue Peak roast per 12oz bag?", "expected_keywords": ["$18", "Summit Blend", "Moonlight Decaf"], "ground_truth": "Summit Blend and Moonlight Decaf are the cheapest at $18 per 12oz bag.", "category": "pricing"}
+{"question": "What is the free shipping threshold at Blue Peak?", "expected_keywords": ["$35"], "ground_truth": "Orders over $35 ship free.", "category": "pricing"}
+{"question": "How much does the subscription cost for one bag?", "expected_keywords": ["$16"], "ground_truth": "The subscription costs $16 per month for one 12oz bag.", "category": "pricing"}
+{"question": "How much do five cold brew cans cost?", "expected_keywords": ["$4.50"], "ground_truth": "Five cans at $4.50 each cost $22.50.", "category": "pricing"}
+{"question": "Is there a minimum order for wholesale?", "expected_keywords": ["four bags", "minimum"], "ground_truth": "Yes, the minimum wholesale order is four bags.", "category": "pricing"}
+{"question": "How do I start a return?", "expected_keywords": ["hello@bluepeak.example", "order number"], "ground_truth": "To start a return, email hello@bluepeak.example with your order number.", "category": "policies"}
+{"question": "How long do I have to return an unopened bag?", "expected_keywords": ["30-day"], "ground_truth": "You have 30 days to return an unopened bag.", "category": "policies"}
+{"question": "Can I return an opened bag of coffee?", "expected_keywords": ["Opened bags cannot be returned"], "ground_truth": "No, opened bags cannot be returned.", "category": "policies"}
+{"question": "What happens if my coffee arrives damaged?", "expected_keywords": ["replace", "free of charge"], "ground_truth": "If a bag arrives damaged, Blue Peak will replace it free of charge.", "category": "policies"}
+{"question": "Can I skip a month of my subscription?", "expected_keywords": ["skip a month"], "ground_truth": "Yes, subscribers can skip a month.", "category": "policies"}
+{"question": "Does it cost anything to cancel a subscription?", "expected_keywords": ["cancel", "no fee"], "ground_truth": "No, you can cancel with no fee.", "category": "policies"}
+{"question": "When do subscription boxes ship?", "expected_keywords": ["first Monday"], "ground_truth": "Subscription boxes ship on the first Monday of each month.", "category": "policies"}
+{"question": "How do I pause my subscription?", "expected_keywords": ["account page"], "ground_truth": "You can pause anytime from your account page.", "category": "policies"}
+{"question": "How many points do you earn per dollar spent?", "expected_keywords": ["1 point", "$1"], "ground_truth": "You earn 1 point for every $1 spent.", "category": "policies"}
+{"question": "How much do you need to spend to earn a $10 reward?", "expected_keywords": ["100 points", "$10"], "ground_truth": "You need to spend $100 to earn 100 points, which gets a $10 reward.", "category": "policies"}
+{"question": "Do Peak Points ever expire?", "expected_keywords": ["never expire"], "ground_truth": "No, Peak Points never expire.", "category": "policies"}
+{"question": "What else do Peak Points members get?", "expected_keywords": ["early access", "seasonal"], "ground_truth": "Members also get early access to limited seasonal roasts.", "category": "policies"}
+{"question": "How do I set up a wholesale account?", "expected_keywords": ["wholesale@bluepeak.example"], "ground_truth": "To set up a wholesale account, email wholesale@bluepeak.example.", "category": "policies"}
+{"question": "Does Blue Peak use carbon-neutral shipping?", "expected_keywords": ["carbon-neutral"], "ground_truth": "Yes, Blue Peak uses carbon-neutral shipping on every order.", "category": "policies"}
+{"question": "What does Blue Peak donate to reforestation?", "expected_keywords": ["1%", "revenue"], "ground_truth": "Blue Peak donates 1% of revenue to reforestation projects.", "category": "policies"}
+{"question": "What powers the Blue Peak roastery?", "expected_keywords": ["renewable electricity"], "ground_truth": "The roastery runs on 100% renewable electricity.", "category": "policies"}
+{"question": "How long should a pour-over take in total?", "expected_keywords": ["3 minutes"], "ground_truth": "Total brew time for pour-over should be about 3 minutes.", "category": "brewing"}
+{"question": "How long do you bloom the grounds for?", "expected_keywords": ["30 seconds"], "ground_truth": "Bloom the grounds for 30 seconds.", "category": "brewing"}
+{"question": "How do you pour the water during a pour-over?", "expected_keywords": ["slowly", "circles"], "ground_truth": "Pour slowly in circles until you reach your target weight.", "category": "brewing"}
+{"question": "What does a 1:16 ratio mean?", "expected_keywords": ["1 gram", "16 grams"], "ground_truth": "A 1:16 ratio means 1 gram of coffee for every 16 grams of water.", "category": "brewing"}
+{"question": "How long do the Saturday cuppings last?", "expected_keywords": ["45 minutes"], "ground_truth": "The Saturday cuppings last about 45 minutes.", "category": "brewing"}
+{"question": "Do I need to book for a Saturday cupping?", "expected_keywords": ["no booking"], "ground_truth": "No, no booking is needed for the Saturday cuppings.", "category": "brewing"}
+{"question": "How much does a Saturday cupping cost?", "expected_keywords": ["free"], "ground_truth": "The Saturday cuppings are free.", "category": "brewing"}
+{"question": "When is the beginner brewing class?", "expected_keywords": ["first Sunday"], "ground_truth": "The beginner brewing class is on the first Sunday of every month.", "category": "brewing"}
+{"question": "Where are the Saturday cuppings held?", "expected_keywords": ["Portland flagship"], "ground_truth": "The cuppings are held at the Portland flagship store.", "category": "brewing"}
+{"question": "What brew method is best for Midnight Dark?", "expected_keywords": ["espresso", "French press"], "ground_truth": "Midnight Dark is best brewed as espresso or in a French press.", "category": "brewing"}
+{"question": "What brew method is best for Sunrise Light?", "expected_keywords": ["pour-over"], "ground_truth": "Sunrise Light is best brewed as pour-over.", "category": "brewing"}
+{"question": "What brew methods work for the Summit Blend?", "expected_keywords": ["pour-over", "drip"], "ground_truth": "Summit Blend works well for pour-over and drip machines.", "category": "brewing"}
+{"question": "How much water do I need for 20 grams of coffee at a 1:16 ratio?", "expected_keywords": ["1:16"], "ground_truth": "At 1:16, 20 grams of coffee needs 320 grams of water.", "category": "brewing"}
+{"question": "Does Blue Peak run brewing classes?", "expected_keywords": ["brewing class", "first Sunday"], "ground_truth": "Yes, Blue Peak runs a beginner brewing class on the first Sunday of every month.", "category": "brewing"}
+{"question": "How often are the public cuppings?", "expected_keywords": ["Saturdays"], "ground_truth": "Public cuppings are held on Saturdays.", "category": "brewing"}
+{"question": "What time do the Saturday cuppings start?", "expected_keywords": ["10am"], "ground_truth": "The cuppings start at 10am on Saturdays.", "category": "brewing"}
